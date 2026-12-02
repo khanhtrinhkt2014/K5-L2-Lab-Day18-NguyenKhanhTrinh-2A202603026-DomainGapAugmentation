@@ -1,5 +1,5 @@
 {
-  "note": "Thêm 200 ảnh mô phỏng vào 30 ảnh thật để xem AP50 trên ảnh thật có tăng không.",
+  "note": "Thêm 200 ảnh mô phỏng để xem AP50 trên ảnh thật có tăng không.",
   "real": 1,
   "synth": {
     "count": 200

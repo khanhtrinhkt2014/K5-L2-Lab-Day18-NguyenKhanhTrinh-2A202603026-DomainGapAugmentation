@@ -1,0 +1,13 @@
+{
+  "note": "Từ thu2, chỉ lấy ảnh mô phỏng ban ngày (night 0) vì ảnh thật toàn ban ngày, kỳ vọng gap nhỏ hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

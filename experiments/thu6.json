@@ -1,0 +1,17 @@
+{
+  "note": "Từ thu2, dán thêm ô tô và người nhỏ từ simulator vào ảnh thật để model học vật xa, nhỏ mà synth_only bỏ sót.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

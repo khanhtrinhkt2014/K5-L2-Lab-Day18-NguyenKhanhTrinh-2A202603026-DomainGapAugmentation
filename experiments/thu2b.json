@@ -1,0 +1,12 @@
+{
+  "note": "Lặp lại đúng cấu hình thu2 với seed 1 để đo mức dao động AP50 do lấy mẫu và huấn luyện.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
