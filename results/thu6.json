@@ -1,0 +1,84 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu2, dán thêm ô tô và người nhỏ từ simulator vào ảnh thật để model học vật xa, nhỏ mà synth_only bỏ sót.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 77,
+  "labels": "5422a5563181",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 10,
+        "fp": 12,
+        "ap50": 37.8,
+        "recall": 40.0,
+        "precision": 45.5
+      },
+      "car": {
+        "support": 89,
+        "tp": 56,
+        "fp": 26,
+        "ap50": 66.6,
+        "recall": 62.9,
+        "precision": 68.3
+      },
+      "all": {
+        "support": 114,
+        "tp": 66,
+        "fp": 38,
+        "ap50": 52.2,
+        "recall": 57.9,
+        "precision": 63.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}

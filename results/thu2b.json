@@ -1,0 +1,79 @@
+{
+  "name": "thu2b",
+  "protocol": 2,
+  "seed": 1,
+  "config": {
+    "note": "Lặp lại đúng cấu hình thu2 với seed 1 để đo mức dao động AP50 do lấy mẫu và huấn luyện.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "5422a5563181",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 9,
+        "fp": 14,
+        "ap50": 30.5,
+        "recall": 36.0,
+        "precision": 39.1
+      },
+      "car": {
+        "support": 89,
+        "tp": 58,
+        "fp": 17,
+        "ap50": 68.6,
+        "recall": 65.2,
+        "precision": 77.3
+      },
+      "all": {
+        "support": 114,
+        "tp": 67,
+        "fp": 31,
+        "ap50": 49.5,
+        "recall": 58.8,
+        "precision": 68.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}
